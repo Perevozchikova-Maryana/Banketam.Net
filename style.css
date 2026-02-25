@@ -1,0 +1,51 @@
+*{box-sizing: border-box;}
+
+body{
+	margin: 0px;
+	font-family: Oswald;
+	background: linear-gradient(#FFFDD0, #006400, #DAA520);
+}
+
+.container{
+	max-width: 420px;
+	margin: 80px auto;
+	padding: 30px;
+	border-radius: 15px;
+}
+
+.banner{
+	background-color: #FFFDD0;
+	padding: 60px 20px;
+	text-align: center;
+}
+
+.slider{
+	position: relative;
+	max-width: 800px;
+	margin: 30px auto;
+}
+
+.slide{
+	width: 100%;
+	display: none;
+	border-radius: 15px;
+}
+
+.slide.activ{display: block;}
+
+.prev, .next{
+	position: absolute;
+	top: 50%;
+}
+
+
+
+}
+
+.footer{
+	background-color: #DAA520 ;
+	color: white;
+	text-align: center;
+	padding: 20px;
+	margin-top: 50px;
+}
